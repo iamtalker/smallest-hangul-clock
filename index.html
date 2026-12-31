@@ -30,6 +30,7 @@ button[aria-pressed=true] { background: var(--on); color: var(--bg); border-colo
 input[type=range] { width: 100%; accent-color: #f0c265; margin-top: 16px; }
 @media (prefers-reduced-motion: reduce) { #board span { transition: none; } }
 </style>
+<style>.more{margin:40px 0 0}@media print{.more{display:none!important}}</style>
 </head>
 <body>
 <main>
@@ -58,6 +59,7 @@ input[type=range] { width: 100%; accent-color: #f0c265; margin-top: 16px; }
 <h2>5분마다라면 21자</h2>
 <p>5분 단위로만 보여 주면 분에는 이, 삼, 사, 오, 십, 오, 분의 일곱 글자면 됩니다. 모두 21자, 3줄 7칸입니다.</p>
 <p class="soft">정각에는 '분'을 말하지 않고, 오전과 오후는 나누지 않았습니다. '반', '정오', '자정'을 넣으면 글자가 더 필요합니다. 한글 글자 시계는 여러 사람이 만들어 온 것이고, 이 페이지는 글자 수를 따져 본 것입니다. 최소 글자 수를 센 자료가 이미 있는지 찾아보았으나 찾지 못했습니다. <a href="https://github.com/iamtalker/smallest-hangul-clock">코드와 검산</a></p>
+<p class="more"><a href="https://iamtalker.github.io/small-curiosities/" style="color:inherit">궁금해서 끝까지 해 본 다른 것들</a></p>
 </main>
 <script src="clock.js"></script>
 <script>
